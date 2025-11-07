@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>Fragments</h3>
+    <h4>empty tag in react</h4>
+    <p>
+        <!--
+const App = () => {
+  return (
+    <>
+      <h1>Hello</h1>
+      <h2>World</h2>
+    </>
+  )
+}
+        -->
+    </p>
+
+    <p>
+        <h4>react is compoent based languae we need to create multiple comonent to create single website</h4>
+        <h4>components are reusable, multiple components are used to create one website</h4>
+        <h4>component name should start with uppercase</h4>
+        <!--
+
+const C1 =() =>{
+    return(
+        <div>I am pagal</div>
+    )
+}
+
+export default C1
+        -->
+
+    <!--
+  const App = () => {
+
+  return (
+    <>
+      <C1></C1>
+      <C1/>
+      <h1>Hello</h1>
+      <h2>World</h2>
+    </>
+  )
+}  
+    -->
+    </p>
+
+<h3> Props </h3>
+
+<p>
+    <!--
+const App = () => {
+  const num = 10
+ return(
+  <div>
+    <Card a ='a' />
+    <Card a ='b' />
+  </div>
+  
+ )
+
+}
+    -->
+
+    <!--
+const Card = (props) => {
+
+    console.log(props.a)
+    return(
+        <div> Number is {props.a}</div>
+    )
+}
+    -->
+
+    you can use multiple props in single component
+
+    <!--
+const App = () => {
+  const num = 10
+ return(
+  <div>
+    <Card user="abcd" age='40'/>
+   
+  </div>
+  
+ )
+}
+    -->
+
+    <!--
+const Card = (props) => {
+
+    console.log(props)
+    return(
+        <div> 
+            <h2>username: {props.user}</h2>
+            <h2>age: {props.age}</h2>
+        </div>
+    )
+}
+    -->
+</p>
+</body>
+</html>

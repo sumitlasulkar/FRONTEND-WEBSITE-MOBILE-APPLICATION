@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>API : use to fetch data between frontend and backend</h3>
+    <h4> use command  npm i axios command to use apis</h4>
+    <h4>axios is used to call apis</h4>
+
+    <!--
+const App = () => {
+
+    const getData = async () =>{
+      const response = await axios.get("anylink of api")
+      console.log(response)
+    }
+ return(
+  <div>
+    <button onClick={getData}>get data</button>
+    <div>Hello world</div>
+  </div>
+  
+ )
+
+}
+    -->
+
+
+    <!--
+const App = () => {
+
+    const [data, setData] = useState([])
+    const getData = async () =>{
+      const response = await axios.get("anylink of api")
+      setData(response.data)
+    }
+ return(
+  <div>
+    <button onClick={getData}>get data</button>
+    <div>
+      {data.map(function(){
+        return <h3>Hello</h3>
+      })}
+    </div>
+  </div>
+  
+ )
+
+}
+    -->
+
+    <!--
+
+const App = () => {
+
+    const [data, setData] = useState([])
+    const getData = async () =>{
+      const response = await axios.get("anylink of api")
+      setData(response.data)
+    }
+
+    useEffect(() =>{
+      getData()
+    }, [])
+ return(
+  <div>
+    
+    <div>
+      {data.map(function(){
+        return <h3>Hello</h3>
+      })}
+    </div>
+  </div>
+  
+ )
+
+}
+    -->
+
+    use effect is used to do a work again and again
+    and useref is used to perform dom events in react
+
+
+
+    <h3>  Context API  </h3>
+    <h4>used to centralize the data</h4>
+
+    <!--
+  const App = () => {
+
+    return (
+      <div>Hello</div>
+    )
+
+}
+
+
+// main.jsx
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import './index.css'
+import App from './App.jsx'
+import Context from './contextapi/context.jsx'
+
+
+createRoot(document.getElementById('root')).render(
+   <Context>
+          <App />
+   </Context>    
+)
+    -->
+
+
+<!--
+import React from "react";
+
+const Context = () => {
+    const num  = 10;
+    return (
+        <div>Context api{num}</div>
+    )
+}
+export default Context
+
+    -->
+
+<!--
+import React from "react";
+const Context = ({children}) => {
+    const num  = 10;
+    return (
+        <div>{children}</div>
+    )
+}
+export default Context
+-->
+
+to use in multiple components
+<!--
+import React, { createContext } from "react";
+
+
+export const DataContext = createContext()
+
+const Context = ({children}) => {
+    const num  = 10;
+    return (
+        <div>
+            <DataContext.Provider value={num}>
+                {childer}
+            </DataContext.Provider>
+        
+        </div>
+    )
+}
+export default Context
+-->
+
+<!--
+const App = () => {
+
+    const data = useContext(DataContext)
+    console.log(data)
+    return (
+      <div>Hello</div>
+    )
+
+}
+-->
+</body>
+</html>

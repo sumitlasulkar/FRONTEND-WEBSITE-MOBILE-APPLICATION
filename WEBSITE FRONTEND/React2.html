@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>React Hooks</h3>
+    <h2> Special type of functions</h2>
+    <h2> they are functional components </h2>
+
+    <p>
+        <h3>To add multiple components in single container</h3>
+        <!--
+        const App = () => {
+        return (
+        <div>
+        <h1>Hello</h1>
+        <h2>World</h2>
+        </div>
+        )
+        }
+        -->
+    </p>
+    <p>
+        <h3>to add variable with component in html</h3>
+            <!--
+            const App = () => {
+            const variable = 100;
+            return (
+            <div>Hello {variable}</div>
+             )}
+            
+             -->
+    </p>
+
+    <p>
+        <h3>Event listner in react</h3>
+        <!--
+  const App = () => {
+  const ee = () => {
+    console.log("Event listner")
+  }
+  const variable = 100;
+  return (
+    <div>
+      <h1>Hello {variable}</h1>
+      <button onClick={ee}>Event listner button</button>
+    </div>
+  )
+ }
+  -->
+    </p>
+
+    <p>
+        <h3>useStatehook</h3>
+        <!--
+  const App = () => {
+  const [a, setA] = useState(20)
+  const changeA = () =>{
+    console.log("Change number function")
+    setA(30)
+  }
+  return (
+    <div>
+      <h1>Hello {a}</h1>
+      <button onClick={changeA}>Event listner button</button>
+    </div>
+  )
+}
+        -->
+
+        a is readable, setA is writable
+    </p>
+
+    <p>
+        <h3>counter using react</h3>
+        <!--
+  const App = () => {
+  const [num, setnum] = useState(0)
+  return (
+    <div>
+      <h1>number is {num}</h1>
+      <button onClick={()=>setnum(num+10)}>Increment</button>
+      <button onClick={()=>setnum(num-10)}>Decrement</button>
+    </div>
+  )
+}
+  -->
+    </p>
+
+    <p>
+      <h3>Form Handling </h3>
+      <!--
+const App = () => {
+
+  const submitHandler = (e) =>{
+    e.preventDefault()
+    console.log("submitted")
+  }
+ 
+  return (
+    <div>
+      <form onSubmit={(e)=>{
+        submitHandler(e)
+      }}>
+        <input type="text" placeholder="submit yur name"/>
+        <button>submit</button>
+      </form>
+    </div>
+  )
+}    
+      -->
+    </p>
+
+    <p>
+      <h3>two way binding</h3>
+      <!--
+    const App = () => {
+
+  const [userName, setuserName] = useState('')
+  const submitHandler = (e) =>{
+    e.preventDefault()
+    console.log(userName)
+    setuserName('')
+  }
+ 
+  return (
+    <div>
+      <form onSubmit={(e)=>{
+        submitHandler(e)
+      }}>
+        <input type="text" placeholder="submit yur name"
+         value={userName}
+         onChange={(e)=>{
+          setuserName(e.target.value)
+         }}
+        />
+        <button>submit</button>
+      </form>
+    </div>
+  )
+}
+      -->
+    </p>
+    
+</body>
+</html>
